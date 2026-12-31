@@ -1,0 +1,72 @@
+{
+  "task": "Task 2 - SLLN Simulation (Uniform[0, 1])",
+  "distribution": "Uniform(0, 1)",
+  "theoretical_mean": 0.5,
+  "theoretical_variance": 0.08333333333333333,
+  "n": 50000,
+  "seed": 202702,
+  "final_mean": 0.4998468873733925,
+  "final_abs_error": 0.00015311262660749891,
+  "checkpoints": [
+    {
+      "n": 10,
+      "cumulative_mean": 0.6075585393833071,
+      "abs_error": 0.10755853938330706,
+      "theoretical_se": 0.09128709291752768
+    },
+    {
+      "n": 50,
+      "cumulative_mean": 0.4769311240798427,
+      "abs_error": 0.023068875920157272,
+      "theoretical_se": 0.0408248290463863
+    },
+    {
+      "n": 100,
+      "cumulative_mean": 0.4727875749310314,
+      "abs_error": 0.027212425068968593,
+      "theoretical_se": 0.028867513459481287
+    },
+    {
+      "n": 500,
+      "cumulative_mean": 0.49330661546863624,
+      "abs_error": 0.006693384531363755,
+      "theoretical_se": 0.012909944487358055
+    },
+    {
+      "n": 1000,
+      "cumulative_mean": 0.5030002394730202,
+      "abs_error": 0.0030002394730201942,
+      "theoretical_se": 0.009128709291752768
+    },
+    {
+      "n": 5000,
+      "cumulative_mean": 0.5045674237267997,
+      "abs_error": 0.004567423726799746,
+      "theoretical_se": 0.00408248290463863
+    },
+    {
+      "n": 10000,
+      "cumulative_mean": 0.4995678266136837,
+      "abs_error": 0.00043217338631629243,
+      "theoretical_se": 0.0028867513459481286
+    },
+    {
+      "n": 25000,
+      "cumulative_mean": 0.499257669563752,
+      "abs_error": 0.0007423304362479954,
+      "theoretical_se": 0.0018257418583505535
+    },
+    {
+      "n": 50000,
+      "cumulative_mean": 0.4998468873733925,
+      "abs_error": 0.00015311262660749891,
+      "theoretical_se": 0.0012909944487358056
+    }
+  ],
+  "last_exit_index": {
+    "eps_0.05": 23,
+    "eps_0.01": 557,
+    "eps_0.005": 3820,
+    "eps_0.002": 8490
+  }
+}
