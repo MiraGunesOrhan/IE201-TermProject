@@ -45,7 +45,9 @@ All scripts use deterministic random seeds (documented inside each script) so fi
   python src/slln_simulation.py
   ```
 
-  *Outputs:* `results/figures/slln_uniform.png`, `results/data/slln_uniform_summary.json`
+  *Optional flags:* `--n 50000 --seed 202702`  
+  *Outputs:* `results/figures/slln_uniform.png`, `results/data/slln_uniform_summary.json`  
+  *Example summary:* At $n = 50{,}000$, $\bar{X}_n = 0.499847$ ($|\text{error}| = 0.000153$); last exit beyond $\varepsilon = 0.01$ occurs at $n = 557$.
 
 - **Task 3 — CLT Simulation ($U[0, 1]$):**
 
@@ -53,7 +55,9 @@ All scripts use deterministic random seeds (documented inside each script) so fi
   python src/clt_simulation.py
   ```
 
-  *Outputs:* `results/figures/clt_uniform_hist.png`, `results/figures/clt_uniform_qq.png`, `results/data/clt_uniform_summary.json`
+  *Optional flags:* `--m 1000 --seed 202703`  
+  *Outputs:* `results/figures/clt_uniform_hist.png`, `results/figures/clt_uniform_qq.png`, `results/data/clt_uniform_summary.json`  
+  *Example summary:* Excess kurtosis decreases from $-0.618$ at $n = 2$ (Shapiro–Wilk $p < 0.001$) to $-0.097$ at $n = 50$ ($p = 0.434$, KS $D = 0.020$).
 
 - **Task 4 — Monte Carlo $\pi$ Estimation:**
 
@@ -61,7 +65,9 @@ All scripts use deterministic random seeds (documented inside each script) so fi
   python src/monte_carlo_pi.py
   ```
 
-  *Outputs:* `results/figures/pi_estimation.png`, `results/data/pi_estimation_summary.json`
+  *Optional flags:* `--n 100000 --seed 202704`  
+  *Outputs:* `results/figures/pi_estimation.png`, `results/data/pi_estimation_summary.json`  
+  *Example summary:* At $n = 100{,}000$, $\hat{\pi}_n = 3.138880$ ($|\text{error}| = 0.002713$, $0.086\%$).
 
 - **Task 5 — Five-Distribution Comparison (upcoming):**
 

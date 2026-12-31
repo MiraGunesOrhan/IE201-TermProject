@@ -1,0 +1,76 @@
+{
+  "task": "Task 4 - Monte Carlo Pi Estimation",
+  "true_pi": 3.141592653589793,
+  "theoretical_single_sample_std": 1.642183367736324,
+  "n": 100000,
+  "seed": 202704,
+  "inside_count": 78472,
+  "final_pi_hat": 3.13888,
+  "final_abs_error": 0.0027126535897932236,
+  "final_rel_error_pct": 0.08634644554231322,
+  "checkpoints": [
+    {
+      "n": 10,
+      "pi_hat": 3.2,
+      "abs_error": 0.05840734641020706,
+      "rel_error_pct": 1.8591635788130245,
+      "theoretical_se": 0.5193039777692652
+    },
+    {
+      "n": 50,
+      "pi_hat": 3.2,
+      "abs_error": 0.05840734641020706,
+      "rel_error_pct": 1.8591635788130245,
+      "theoretical_se": 0.2322397990556233
+    },
+    {
+      "n": 100,
+      "pi_hat": 3.08,
+      "abs_error": 0.061592653589793045,
+      "rel_error_pct": 1.960555055392467,
+      "theoretical_se": 0.1642183367736324
+    },
+    {
+      "n": 500,
+      "pi_hat": 3.144,
+      "abs_error": 0.002407346410207012,
+      "rel_error_pct": 0.0766282161837951,
+      "theoretical_se": 0.0734406728355591
+    },
+    {
+      "n": 1000,
+      "pi_hat": 3.12,
+      "abs_error": 0.02159265358979301,
+      "rel_error_pct": 0.6873155106573032,
+      "theoretical_se": 0.05193039777692652
+    },
+    {
+      "n": 5000,
+      "pi_hat": 3.1112,
+      "abs_error": 0.03039265358979293,
+      "rel_error_pct": 0.9674282104990365,
+      "theoretical_se": 0.023223979905562332
+    },
+    {
+      "n": 10000,
+      "pi_hat": 3.1356,
+      "abs_error": 0.005992653589792951,
+      "rel_error_pct": 0.1907520882105879,
+      "theoretical_se": 0.01642183367736324
+    },
+    {
+      "n": 50000,
+      "pi_hat": 3.14128,
+      "abs_error": 0.0003126535897930438,
+      "rel_error_pct": 0.009952072858197736,
+      "theoretical_se": 0.007344067283555911
+    },
+    {
+      "n": 100000,
+      "pi_hat": 3.13888,
+      "abs_error": 0.0027126535897932236,
+      "rel_error_pct": 0.08634644554231322,
+      "theoretical_se": 0.005193039777692652
+    }
+  ]
+}
