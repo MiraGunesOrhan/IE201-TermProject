@@ -1,0 +1,82 @@
+{
+  "task": "Task 3 - CLT Simulation (Uniform[0, 1])",
+  "distribution": "Uniform(0, 1)",
+  "theoretical_mean": 0.5,
+  "theoretical_variance": 0.08333333333333333,
+  "n_values": [
+    2,
+    5,
+    10,
+    30,
+    50
+  ],
+  "m": 1000,
+  "seed": 202703,
+  "metrics": [
+    {
+      "n": 2,
+      "m": 1000,
+      "sample_mean": -0.013715125999513697,
+      "sample_std": 1.0069061005822197,
+      "skewness": 0.03295028896763296,
+      "excess_kurtosis": -0.617826807329851,
+      "theoretical_excess_kurtosis": -0.6,
+      "ks_stat": 0.03469112288213291,
+      "ks_pvalue": 0.1759209351203923,
+      "shapiro_w": 0.9909998658571606,
+      "shapiro_pvalue": 8.547618590641907e-06
+    },
+    {
+      "n": 5,
+      "m": 1000,
+      "sample_mean": 0.007842344385904209,
+      "sample_std": 1.0194289517804869,
+      "skewness": -0.013671064956436739,
+      "excess_kurtosis": -0.3438407783415758,
+      "theoretical_excess_kurtosis": -0.24,
+      "ks_stat": 0.02713408535242967,
+      "ks_pvalue": 0.4453767257827691,
+      "shapiro_w": 0.9969096161671643,
+      "shapiro_pvalue": 0.04920136051784169
+    },
+    {
+      "n": 10,
+      "m": 1000,
+      "sample_mean": -0.023570646866578268,
+      "sample_std": 0.9880421568938794,
+      "skewness": -0.04756728237292843,
+      "excess_kurtosis": -0.0352131637948383,
+      "theoretical_excess_kurtosis": -0.12,
+      "ks_stat": 0.016908726123195383,
+      "ks_pvalue": 0.9326416708450624,
+      "shapiro_w": 0.9992783844642954,
+      "shapiro_pvalue": 0.9743789776732745
+    },
+    {
+      "n": 30,
+      "m": 1000,
+      "sample_mean": 0.02148988383886161,
+      "sample_std": 1.01270755283184,
+      "skewness": 0.0006259613112690581,
+      "excess_kurtosis": 0.1816271941786911,
+      "theoretical_excess_kurtosis": -0.04,
+      "ks_stat": 0.01854066359849782,
+      "ks_pvalue": 0.8753709796976598,
+      "shapiro_w": 0.9974239502825809,
+      "shapiro_pvalue": 0.11471192487549436
+    },
+    {
+      "n": 50,
+      "m": 1000,
+      "sample_mean": -0.0037404729556465284,
+      "sample_std": 0.9755228344637253,
+      "skewness": -0.04805273766757856,
+      "excess_kurtosis": -0.09699070720289305,
+      "theoretical_excess_kurtosis": -0.024,
+      "ks_stat": 0.019661676148804652,
+      "ks_pvalue": 0.8267487637595655,
+      "shapiro_w": 0.9983046779835949,
+      "shapiro_pvalue": 0.4341770304388686
+    }
+  ]
+}
