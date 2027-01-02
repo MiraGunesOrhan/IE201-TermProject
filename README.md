@@ -9,7 +9,7 @@ Experimental verification of the **Strong Law of Large Numbers (SLLN)** and the 
 - **Esma Kaynak** ([@esmakaynak](https://github.com/esmakaynak)) — Student ID: `[Student ID]`
 - **Hatice Kahriman** ([@haticekahriman](https://github.com/haticekahriman)) — Student ID: `[Student ID]`
 - **Mira Güneş Orhan** ([@MiraGunesOrhan](https://github.com/MiraGunesOrhan)) — Student ID: `[Student ID]`
-- **Tuana Çağla Çetinkaya** — Student ID: `[Student ID]`
+- **Tuana Çağla Çetinkaya** ([@TuanaCaglaCetinkaya](https://github.com/TuanaCaglaCetinkaya)) — Student ID: `[Student ID]`
 
 ## Installation
 
